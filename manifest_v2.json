@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979817182708",
+    "restype": "watchface",
+    "name": "原神-沃雅妮莎-此夜共沦",
+    "description": "取材自《原神》角色预告「沃雅妮莎：此夜共沦」的浅色晨光渐变表盘，适配小米手环 10 Pro（336×480）。包含时间、日期星期、步数显示，不含 AOD 息屏。原画素材源自《原神》官方 PV，版权归米哈游 / HoYoverse 所有，仅作免费非商用同人交流分享。",
+    "preview": [
+      "media/15486.png",
+      "media/15487.png",
+      "media/15488.png"
+    ],
+    "icon": "media/15484.webp",
+    "cover": "media/15485.webp",
+    "author": [
+      {
+        "name": "Yo-yo",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/vodyanitsa_band10pro.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
